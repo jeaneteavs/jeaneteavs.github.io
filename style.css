@@ -1,0 +1,16 @@
+
+.profile{    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 15vh;
+    padding: 40px;
+}
+.profile-img{
+    height: 200px;
+    width: auto;
+    border-radius: 50%;
+    border: blue 5px solid;
+    margin-right: 40px;
+}   
